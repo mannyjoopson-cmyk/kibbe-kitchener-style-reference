@@ -1,0 +1,24 @@
+{
+  "reference_studio": "https://seasola.com/",
+  "kibbe_families": [
+    {"id": "dramatic", "yin_yang": "Sharp Yang", "vertical": "Long", "silhouettes": ["Structured tailoring", "Sleek column lines", "Crisp geometric lapels"]},
+    {"id": "soft-dramatic", "yin_yang": "Yang + Lush Yin undercurrent", "vertical": "Long", "silhouettes": ["Draped wrap silhouettes", "Bold waist definition", "Fluid luxe fabrics"]},
+    {"id": "flamboyant-natural", "yin_yang": "Blunt Yang + Width", "vertical": "Long", "silhouettes": ["Unconstructed blazers", "Open necklines", "Relaxed vertical layers"]},
+    {"id": "soft-natural", "yin_yang": "Blunt Yang + Soft Yin", "vertical": "Moderate", "silhouettes": ["Soft waist emphasis", "Draped knits", "Breezy natural textures"]},
+    {"id": "dramatic-classic", "yin_yang": "Balanced + Slight Sharp Yang", "vertical": "Moderate", "silhouettes": ["Clean tailored lines", "Sharp minimal collars", "Symmetrical cuts"]},
+    {"id": "soft-classic", "yin_yang": "Balanced + Soft Yin", "vertical": "Moderate", "silhouettes": ["Fluid timeless dresses", "Rounded tailoring", "Soft waist definition"]},
+    {"id": "flamboyant-gamine", "yin_yang": "High Contrast Yin/Yang", "vertical": "Petite/Compact", "silhouettes": ["Color blocking", "Cropped boxy jackets", "Crisp broken lines"]},
+    {"id": "soft-gamine", "yin_yang": "Yin + Crisp Yang Contrast", "vertical": "Petite/Compact", "silhouettes": ["Fitted cropped silhouettes", "Defined waist + playful details", "Structured lightweight fabrics"]},
+    {"id": "theatrical-romantic", "yin_yang": "Yin + Slight Sharp Yang", "vertical": "Petite/Moderate", "silhouettes": ["Tailored curve hugging", "Ornate delicate details", "Tapered cuffs and ankles"]},
+    {"id": "romantic", "yin_yang": "Pure Soft Yin", "vertical": "Petite/Moderate", "silhouettes": ["Soft draping", "Peplum & sweetheart necklines", "Lightweight rounded silhouettes"]}
+  ],
+  "kitchener_essences": [
+    {"id": "dramatic", "keywords": ["Bold", "Angular", "High-contrast", "Striking"]},
+    {"id": "natural", "keywords": ["Relaxed", "Approachable", "Textured", "Effortless"]},
+    {"id": "classic", "keywords": ["Balanced", "Polished", "Timeless", "Understated"]},
+    {"id": "gamine", "keywords": ["Playful", "Crisp", "Youthful", "Spirited"]},
+    {"id": "ingenue", "keywords": ["Sweet", "Delicate", "Small-scale curves", "Soft"]},
+    {"id": "romantic", "keywords": ["Lush", "Sensual", "Ornate", "Flowing"]},
+    {"id": "ethereal", "keywords": ["Elongated", "Luminous", "S-curve drape", "Otherworldly"]}
+  ]
+}
